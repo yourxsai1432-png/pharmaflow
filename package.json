@@ -1,0 +1,11 @@
+{
+  "name": "pharma-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install": "npm --prefix ./pharmaflow-hub-main install",
+    "dev": "npm --prefix ./pharmaflow-hub-main run dev",
+    "build": "npm --prefix ./pharmaflow-hub-main run build",
+    "preview": "npm --prefix ./pharmaflow-hub-main run preview"
+  }
+}

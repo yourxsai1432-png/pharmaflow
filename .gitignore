@@ -1,0 +1,27 @@
+﻿# Node.js
+node_modules/
+dist/
+build/
+.env
+.env.*
+package-lock.json
+pnpm-lock.yaml
+/yarn.lock
+
+# Logs
+npm-debug.log*
+logs
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Misc
+*.local
+
+# Ignore local build and dev artifacts
+public/build/
+public/.DS_Store
